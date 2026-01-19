@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.DS_Store
+.vscode/
+.idea/
+*.log
+*.sqlite3
+# Ignore downloaded captions (you can remove this if you want to keep .vtt files in the repo)
+*.vtt
